@@ -8,6 +8,7 @@ public class OrdersummaryApplication {
 
 	public static void main(String[] args) {
 		SpringApplication.run(OrdersummaryApplication.class, args);
+
 	}
 
 }
