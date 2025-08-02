@@ -1,0 +1,13 @@
+2025-08-02 13:05:00.251304+05:30 jdbc[13]: exception
+org.h2.jdbc.JdbcSQLSyntaxErrorException: Syntax error in SQL statement "[*]ID USERS USERS USERS ID USERS USERS"; expected "INSERT"; SQL statement:
+ID USERS USERS USERS ID USERS USERS [42001-224]
+2025-08-02 13:07:39.882743+05:30 jdbc[13]: exception
+org.h2.jdbc.JdbcSQLSyntaxErrorException: Syntax error in SQL statement "[*]ID"; expected "INSERT"; SQL statement:
+ID [42001-224]
+2025-08-02 21:57:07.870039+05:30 jdbc[14]: exception
+org.h2.jdbc.JdbcSQLSyntaxErrorException: Syntax error in SQL statement "SELECT * FROM USERS PRODUCTS [*]PRODUCTS PRODUCTS"; SQL statement:
+SELECT * FROM USERS PRODUCTS PRODUCTS PRODUCTS [42000-224]
+2025-08-02 21:58:51.357248+05:30 jdbc[3]: exception
+org.h2.jdbc.JdbcSQLNonTransientException: The object is already closed [90007-224]
+2025-08-02 21:58:51.374085+05:30 jdbc[3]: exception
+org.h2.jdbc.JdbcSQLNonTransientException: The object is already closed [90007-224]
